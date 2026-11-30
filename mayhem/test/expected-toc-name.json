@@ -1,0 +1,132 @@
+[
+
+
+
+
+{"dumpId":2210,"catalogOid":3456,"objectOid":16472,"tag":"COLLATION","schema":"toc_fixture","relation":"","name":"fixture_collation","owner":"postgres"}
+,
+{"dumpId":3581,"catalogOid":0,"objectOid":0,"tag":"COMMENT","schema":"toc_fixture","relation":"","name":"fixture_collation","owner":"postgres"}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+,
+{"dumpId":277,"catalogOid":1255,"objectOid":16452,"tag":"FUNCTION","schema":"toc_fixture","relation":"","name":"fixture_add","owner":"postgres","args":"integer, integer","argsList":["integer","integer"]}
+,
+{"dumpId":3589,"catalogOid":0,"objectOid":0,"tag":"COMMENT","schema":"toc_fixture","relation":"","name":"fixture_add","owner":"postgres","args":"a integer, b integer","argsList":["a integer","b integer"]}
+,
+{"dumpId":235,"catalogOid":1255,"objectOid":16458,"tag":"FUNCTION","schema":"toc_fixture","relation":"","name":"fixture_eq_fn","owner":"postgres","args":"integer, integer","argsList":["integer","integer"]}
+,
+{"dumpId":274,"catalogOid":1255,"objectOid":16571,"tag":"FUNCTION","schema":"toc_fixture","relation":"","name":"fixture_evt_fn","owner":"postgres","args":"","argsList":[]}
+,
+{"dumpId":236,"catalogOid":1255,"objectOid":16460,"tag":"FUNCTION","schema":"toc_fixture","relation":"","name":"fixture_neg_fn","owner":"postgres","args":"integer","argsList":["integer"]}
+,
+{"dumpId":232,"catalogOid":1255,"objectOid":16453,"tag":"PROCEDURE","schema":"toc_fixture","relation":"","name":"fixture_proc","owner":"postgres","args":"integer","argsList":["integer"]}
+,
+{"dumpId":3590,"catalogOid":0,"objectOid":0,"tag":"COMMENT","schema":"toc_fixture","relation":"","name":"fixture_proc","owner":"postgres","args":"IN a integer","argsList":["IN a integer"]}
+,
+{"dumpId":233,"catalogOid":1255,"objectOid":16456,"tag":"FUNCTION","schema":"toc_fixture","relation":"","name":"fixture_scale","owner":"postgres","args":"integer[], integer","argsList":["integer[]","integer"]}
+,
+{"dumpId":3591,"catalogOid":0,"objectOid":0,"tag":"COMMENT","schema":"toc_fixture","relation":"","name":"fixture_scale","owner":"postgres","args":"b integer[], a integer","argsList":["b integer[]","a integer"]}
+
+,
+{"dumpId":932,"catalogOid":1255,"objectOid":16454,"tag":"AGGREGATE","schema":"toc_fixture","relation":"","name":"fixture_concat","owner":"postgres","args":"text","argsList":["text"]}
+,
+{"dumpId":3592,"catalogOid":0,"objectOid":0,"tag":"COMMENT","schema":"toc_fixture","relation":"","name":"fixture_concat","owner":"postgres","args":"text","argsList":["text"]}
+,
+{"dumpId":933,"catalogOid":1255,"objectOid":16455,"tag":"AGGREGATE","schema":"toc_fixture","relation":"","name":"fixture_count_fn","owner":"postgres","args":"*","argsList":[]}
+,
+{"dumpId":3593,"catalogOid":0,"objectOid":0,"tag":"COMMENT","schema":"toc_fixture","relation":"","name":"fixture_count_fn","owner":"postgres","args":"*","argsList":[]}
+
+
+
+
+,
+{"dumpId":2078,"catalogOid":2753,"objectOid":16462,"tag":"OPERATOR FAMILY","schema":"toc_fixture","relation":"","name":"fixture_int_ops","owner":"postgres"}
+,
+{"dumpId":3596,"catalogOid":0,"objectOid":0,"tag":"COMMENT","schema":"toc_fixture","relation":"","name":"fixture_int_ops","owner":"postgres","accessMethod":"btree"}
+,
+{"dumpId":1929,"catalogOid":2616,"objectOid":16463,"tag":"OPERATOR CLASS","schema":"toc_fixture","relation":"","name":"fixture_int_ops_class","owner":"postgres"}
+,
+{"dumpId":3597,"catalogOid":0,"objectOid":0,"tag":"COMMENT","schema":"toc_fixture","relation":"","name":"fixture_int_ops_class","owner":"postgres","accessMethod":"btree"}
+,
+{"dumpId":3161,"catalogOid":2607,"objectOid":16473,"tag":"CONVERSION","schema":"toc_fixture","relation":"","name":"fixture_conv","owner":"postgres"}
+,
+{"dumpId":3598,"catalogOid":0,"objectOid":0,"tag":"COMMENT","schema":"toc_fixture","relation":"","name":"fixture_conv","owner":"postgres"}
+,
+{"dumpId":2117,"catalogOid":3600,"objectOid":16475,"tag":"TEXT SEARCH DICTIONARY","schema":"toc_fixture","relation":"","name":"fixture_tsdict","owner":"postgres"}
+,
+{"dumpId":3599,"catalogOid":0,"objectOid":0,"tag":"COMMENT","schema":"toc_fixture","relation":"","name":"fixture_tsdict","owner":"postgres"}
+,
+{"dumpId":2148,"catalogOid":3602,"objectOid":16476,"tag":"TEXT SEARCH CONFIGURATION","schema":"toc_fixture","relation":"","name":"fixture_tsconfig","owner":"postgres"}
+,
+{"dumpId":3600,"catalogOid":0,"objectOid":0,"tag":"COMMENT","schema":"toc_fixture","relation":"","name":"fixture_tsconfig","owner":"postgres"}
+
+
+
+
+
+
+,
+{"dumpId":230,"catalogOid":1259,"objectOid":16487,"tag":"FOREIGN TABLE","schema":"toc_fixture","relation":"","name":"fixture_foreign_table","owner":"postgres"}
+,
+{"dumpId":3604,"catalogOid":0,"objectOid":0,"tag":"COMMENT","schema":"toc_fixture","relation":"fixture_foreign_table","name":"","owner":"postgres"}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+,
+{"dumpId":3403,"catalogOid":3381,"objectOid":16474,"tag":"STATISTICS","schema":"toc_fixture","relation":"","name":"fixture_stats","owner":"postgres"}
+,
+{"dumpId":3616,"catalogOid":0,"objectOid":0,"tag":"COMMENT","schema":"toc_fixture","relation":"","name":"fixture_stats","owner":"postgres"}
+
+
+
+
+
+
+
+
+
+
+
+,
+{"dumpId":3561,"catalogOid":6106,"objectOid":16575,"tag":"PUBLICATION TABLE","schema":"toc_fixture","relation":"fixture_pub","name":"child","owner":"postgres"}
+,
+{"dumpId":3560,"catalogOid":6106,"objectOid":16574,"tag":"PUBLICATION TABLE","schema":"toc_fixture","relation":"fixture_pub","name":"parent","owner":"postgres"}
+,
+{"dumpId":3562,"catalogOid":6237,"objectOid":16577,"tag":"PUBLICATION TABLES IN SCHEMA","schema":"toc_fixture","relation":"fixture_pub_schema","name":"toc_fixture","owner":"postgres"}
+
+
+
+
+
+
+
+
+]

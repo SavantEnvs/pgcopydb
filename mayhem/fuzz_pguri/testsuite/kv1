@@ -1,0 +1,1 @@
+host=src1,src2 port=5432,5433 dbname=app user=me password=p@ss application_name=x

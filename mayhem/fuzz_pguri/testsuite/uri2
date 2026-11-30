@@ -1,0 +1,1 @@
+postgresql://h1:5432,h2:5433/db%20name?target_session_attrs=read-write&connect_timeout=1

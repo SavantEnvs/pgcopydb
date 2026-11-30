@@ -1,0 +1,11 @@
+project: savantenvs/pgcopydb
+target: fuzz_pguri
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_pguri
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_pguri/testsuite
